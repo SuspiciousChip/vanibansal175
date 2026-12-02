@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-header.png" />
-    <img src="./assets/profile-header.gif" alt="Vani Bansal, frontend and full-stack engineer" width="900" />
-  </picture>
+  <img src="./assets/profile-header.gif" alt="Vani Bansal, frontend and full-stack engineer" width="900" />
 </p>
 
 <p align="center">
