@@ -12,7 +12,7 @@
 
 ## About
 
-> Building useful things and learning in public.
+> Building useful things and learning in public
 
 - 👥 **3** followers · **6** following
 
