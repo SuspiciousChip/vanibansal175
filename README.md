@@ -1,47 +1,52 @@
-## Profile snapshot
-
-<div align="center">
-
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=vanibansal175&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F259362640%3Fu%3D05658e639de4660ea57c94bb2ba8efacdd125b87%26v%3D4" alt="vanibansal175 hero visual" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-header.png" />
+    <img src="./assets/profile-header.gif" alt="Vani Bansal, frontend and full-stack engineer" width="900" />
+  </picture>
 </p>
 
-<p><b>Frontend or full-stack engineer</b></p>
-
-</div>
-
-## About
-
-> Building useful things and learning in public.
-
-- 👥 **3** followers · **6** following
-
-*Small, useful work over vague claims.*
-
-## Core toolkit
+<p align="center">
+  I build useful products across the browser, backend, and occasionally the physical world.
+</p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=vanibansal175&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F259362640%3Fu%3D05658e639de4660ea57c94bb2ba8efacdd125b87%26v%3D4" alt="vanibansal175 stack visual" />
+  <a href="#selected-work">Selected work</a>
+  &nbsp;·&nbsp;
+  <a href="#activity">Activity</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/vanibansal175?tab=repositories">All repositories</a>
+</p>
+
+## Toolkit by repository
+
+<p align="center">
+  <img src="./assets/languages.svg" alt="Repository-weighted language usage" width="900" />
 </p>
 
 ## Selected work
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=vanibansal175&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F259362640%3Fu%3D05658e639de4660ea57c94bb2ba8efacdd125b87%26v%3D4" alt="vanibansal175 projects visual" />
+  <a href="https://github.com/vanibansal175?tab=repositories">
+    <img src="./assets/projects.svg" alt="Selected GitHub projects with languages, stars, and update dates" width="900" />
+  </a>
 </p>
 
-## Let’s connect
+## Current focus
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=vanibansal175&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F259362640%3Fu%3D05658e639de4660ea57c94bb2ba8efacdd125b87%26v%3D4" alt="vanibansal175 social visual" />
-</p>
-
-<a href="https://github.com/vanibansal175">GitHub</a>
+Connecting polished web interfaces to real systems, from real-time collaboration software to ESP32 hardware control.
 
 ## Activity
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=vanibansal175&theme=satan" alt="vanibansal175 contribution activity" />
+  <img src="./assets/activity.svg" alt="Contribution activity over the last year" width="900" />
 </p>
 
-<p align="center"><sub>vanibansal175 · <a href="https://www.gitskins.com/readme-generator?template=community-recruiter-ready-danv">Recruiter-ready</a> template by <a href="https://www.gitskins.com/creators/itzz-shantanu">@itzz-shantanu</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=recruiter">Recruiter-ready</a> by GitSkins · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+## Connect
+
+<p align="center">
+  <a href="https://github.com/vanibansal175"><strong>GitHub</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/vanibansal175?tab=followers"><strong>Community</strong></a>
+</p>
+
+<p align="center"><sub>Profile data refreshes automatically every Monday.</sub></p>
